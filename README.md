@@ -61,5 +61,4 @@ requirements.txt                 - Required Python libraries
 ## Author
 
 P.Nanda kishore
-
 B.Tech Data Science Student
